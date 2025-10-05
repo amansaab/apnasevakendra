@@ -1,0 +1,268 @@
+/* # Basic Reset and Common Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f9;
+    color: #333;
+    line-height: 1.6;
+}
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.section-padding {
+    padding: 80px 0;
+}
+.bg-light {
+    background-color: #ffffff;
+}
+.section-title {
+    color: #007bff; /* CSC Blue */
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 32px;
+    position: relative;
+}
+.section-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background-color: #ffc107; /* Highlight Yellow */
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+a {
+    text-decoration: none;
+    color: #007bff;
+}
+
+/* # Header & Navigation */
+header {
+    background-color: #007bff;
+    color: white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+}
+.logo {
+    display: flex;
+    align-items: center;
+}
+.logo i {
+    font-size: 28px;
+    margin-right: 10px;
+    color: #ffc107;
+}
+.logo h1 {
+    font-size: 24px;
+    margin: 0;
+}
+.nav-links {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+.nav-links li a {
+    color: white;
+    padding: 10px 15px;
+    font-weight: 500;
+    transition: background-color 0.3s;
+    border-radius: 5px;
+}
+.nav-links li a:hover {
+    background-color: #0056b3;
+}
+
+/* # Buttons */
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 50px;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 20px;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+.primary-btn {
+    background-color: #28a745; /* Success Green */
+    color: white;
+}
+.primary-btn:hover {
+    background-color: #218838;
+}
+.secondary-btn {
+    background-color: transparent;
+    color: white;
+    border-color: white;
+    margin-left: 15px;
+}
+.secondary-btn:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* # Hero Section */
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('hero-bg-default.jpg') no-repeat center center/cover;
+    /* NOTE: 'hero-bg-default.jpg' को अपनी एक अच्छी इमेज से बदलें */
+    color: white;
+    padding: 120px 0;
+    text-align: center;
+}
+.hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+.hero-content .subtitle {
+    font-size: 18px;
+    color: #ffc107;
+    margin-bottom: 5px;
+}
+.hero-content h2 {
+    font-size: 48px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: white;
+}
+.hero-content p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+/* # Features Section (हमें क्यों चुनें) */
+.feature-grid {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    text-align: center;
+}
+.feature-item {
+    flex: 1;
+    padding: 30px;
+    border-radius: 8px;
+    background-color: #fff;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s;
+}
+.feature-item:hover {
+    transform: translateY(-10px);
+}
+.feature-item i {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+.icon-blue { color: #007bff; }
+.icon-green { color: #28a745; }
+.icon-red { color: #dc3545; }
+
+/* # Services Section */
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+.service-card {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    text-align: left;
+    border-left: 5px solid #ffc107;
+    transition: box-shadow 0.3s;
+}
+.service-card:hover {
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+.service-icon {
+    font-size: 30px;
+    color: #007bff;
+    margin-bottom: 15px;
+}
+.service-card h3 {
+    margin-top: 0;
+    color: #333;
+}
+
+/* # Gallery Section */
+.gallery-section {
+    background-color: #f4f7f9;
+}
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+.gallery-item {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.gallery-note {
+    margin-top: 20px;
+    font-style: italic;
+    color: #6c757d;
+}
+
+/* # Contact Section */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    text-align: left;
+}
+.contact-info p {
+    margin: 15px 0;
+}
+.contact-info i {
+    margin-right: 10px;
+    color: #007bff;
+}
+.contact-map iframe {
+    border-radius: 8px;
+}
+
+/* # Footer */
+footer {
+    background-color: #343a40;
+    color: #bbb;
+    padding: 25px 0;
+    text-align: center;
+    font-size: 14px;
+}
+.footer-highlight {
+    color: #28a745;
+    font-weight: bold;
+}
+
+
+/* # Responsive Design (मोबाइल के लिए) */
+@media (max-width: 768px) {
+    .hero-content h2 {
+        font-size: 36px;
+    }
+    .header .container {
+        flex-direction: column;
+    }
+    .nav-links {
+        margin-top: 10px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .feature-grid, .contact-grid {
+        flex-direction: column;
+    }
+    .secondary-btn {
+        margin-left: 0;
+        margin-top: 10px;
+    }
+}
